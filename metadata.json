@@ -1,0 +1,5 @@
+{
+  "name": "KHR Armory",
+  "description": "Brandless procedural 3D launcher and KHR_physics_rigid_bodies glTF workbench for Three.js / R3F.",
+  "requestFramePermissions": []
+}
